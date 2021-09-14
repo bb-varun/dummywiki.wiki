@@ -9,11 +9,11 @@ MAILGUN_DOMAIN: 'domain
 
 * Cloudflare
 We used it for picking up the IP address from where the user logins and centers the map according to that location.
-Using GeoCoder gem we can geocode latitude and longitude of the user picked up from the cloudflare.
+Using GeoCoder gem we can geocode the latitude and longitude of the user picked up from the Cloudflare.
 
 * Mapbox GL JS
-> Used for map loading based on their location, but we used style of loationIQ.
-> Used this API to make map dynamic.
+> Used for map loading based on their location, but we used style of locationIQ.
+> Used this API's events to make the map dynamic.
 
 * LocationIQ
  LocationIQ provides beautiful and customizable map tiles to visualize location data on your websites and apps.
