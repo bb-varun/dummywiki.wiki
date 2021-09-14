@@ -1,4 +1,4 @@
-**ABOUT **
+# ABOUT
 
 PubliCV is an Open Source platform launched on International Workers Day 2020. It offers users an option to create their digital CVs and will work as a website for them. It will let the users publish their CVs like name.publicv.org. Companies can also look for job seekers based on their requirements. Companies can contact jobseekers without creating an account.
 The CV that will be created will be digital.
