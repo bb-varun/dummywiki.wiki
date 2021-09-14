@@ -10,7 +10,9 @@ The CV that will be created will be digital.
 
 * publiCV goes straight to the point no making of new friends, connect with people, being socialized just find the company and get the job.
 
-* Usually time wasters are kept away as it is a very long process and only genuine people will come forward to build their CV’s.
+* Usually time wasters are kept away as it is a very long process and only genuine people will come forward to build their CVs.
+
+* User will see a map on the Login Page and Home Page which will tell the current and nearby locations of a jobseeker.
 
 
  
