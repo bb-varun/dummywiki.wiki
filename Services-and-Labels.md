@@ -34,4 +34,5 @@ There are many labels that are made to check the progress of the task or they te
 6. new feature
 7. ready for review
 8. priority major
+9. help required
 
