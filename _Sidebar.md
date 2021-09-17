@@ -1,0 +1,1 @@
+![d,m.vd](C:\Users\nikit)
